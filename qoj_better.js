@@ -12,6 +12,7 @@
 // @match        https://love.larunatre.cy/*
 // @match        https://hate.larunatre.cy/*
 // @match        https://love-qingyu.qoj.ac/
+// @match        https://larunatre.cy/*
 // @grant        GM_getValue
 // @grant        GM_setValue
 // @license      MIT
@@ -33,6 +34,7 @@ const DOMAIN_OPTIONS = [
     { host: 'love.larunatre.cy', contestOnly: false },
     { host: 'hate.larunatre.cy', contestOnly: false },
     { host: 'love-qingyu.qoj.ac', contestOnly: false },
+    { host: 'larunatre.cy', contestOnly: false },
     { host: 'contest.ucup.ac', contestOnly: true },
 ];
 
